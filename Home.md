@@ -1,5 +1,5 @@
 
-### Anleitung 
+# Anleitung 
 
 Wichtige Projektbezogene Daten aus dem Projektsteckbrief werden hier eingetragen.
 
