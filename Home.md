@@ -8,5 +8,3 @@ Durch draw.io können dynamische Diagramme erstellt werden, dafür müssen die h
 
 Draw.io Befehl zum Anzeigen:
 Pfad muss angepasst werden!
-
-![Alt](https://github.com/CrossMediaProject/wedDing/blob/main/Stakeholder-Portfolio.drawio.png)
